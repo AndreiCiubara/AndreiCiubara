@@ -59,10 +59,10 @@ things where mathematics meets real decisions: quantitative tools, multi-agent A
 
 | Project | What it is | Stack |
 |---|---|---|
-| **MACH · p4radigm** | Five autonomous AI agents running a simulated health authority, built in 19h under live rule changes, outages, prompt injections and impostor agents. I owned the repo, the release log and the hospital agent. | Python · LLM agents · Docker |
-| **Network Brain** | Local-first relationship intelligence: decay scoring, Brandes betweenness, Tarjan cut vertices, modularity clustering and intro suggestions. 19 test suites. | TypeScript · Next.js 15 · SQLite |
+| **[MACH · p4radigm](https://github.com/AndreiCiubara/MACH-P4radigm)** | Five autonomous AI agents running a simulated health authority, built in 19h under live rule changes, outages, prompt injections and impostor agents. I owned the repo, the release log and the hospital agent. | Python · LLM agents · Docker |
+| **Network Brain** | Local-first relationship intelligence: decay scoring, Brandes betweenness, Tarjan cut vertices, modularity clustering and intro suggestions. 17 test suites. | TypeScript · Next.js 15 · SQLite |
 | **[FocusAid](https://github.com/AurelianVIII/Katchy)** | BAINSA Hackathon: AI "catch me up" summaries for missed lecture moments, with an in-browser LLM and webcam attention tracking. I owned the summaries workstream and integration. | TypeScript · WebLLM · MediaPipe |
-| **Astraia** | Guided CSRD sustainability-reporting assistant: five data-collection steps produce a report. | Python · Flask · SQLite |
+| **[Astraia](https://github.com/AndreiCiubara/astraia-demo)** | Guided CSRD sustainability-reporting assistant: five data-collection steps produce an ESRS-structured report. | Python · Flask · SQLite |
 
 <sub>The hologram portrait above is rendered from a photo by <a href="tools/make_hologram.py"><code>tools/make_hologram.py</code></a> (NumPy + Pillow).</sub>
 
