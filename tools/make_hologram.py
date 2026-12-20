@@ -1,25 +1,58 @@
-"""Render a blue, pixelated hologram of a portrait cut-out.
+"""Render a pixelated hologram of a portrait cut-out.
 
 Usage:
     pip install rembg pillow numpy
     rembg i photo.jpg cutout.png          # remove the background (u2net_human_seg works well)
-    python make_hologram.py cutout.png out/
+    python make_hologram.py cutout.png out/ [--theme grey|blue]
 
 Pipeline: local-contrast tone mapping -> Sobel edges + silhouette rim light ->
-84x105 pixel grid -> blue colour ramp -> LED cells, bloom, scan line, glitch frames.
+84x105 pixel grid -> colour ramp (grey by default) -> LED cells, bloom, scan line, glitch frames.
 
 Outputs (in the folder given as argv[2]):
   hologram.png        transparent static render (for the website)
   hologram-card.png   static render on a dark card (fallback / social preview)
   hologram.gif        animated render on a dark card (for the GitHub profile README)
 """
-import sys, os, math, random
+import argparse, os, math
 import numpy as np
 from PIL import Image, ImageFilter
 
-SRC = sys.argv[1]
-OUT = sys.argv[2]
+parser = argparse.ArgumentParser(description="Render a pixelated hologram of a portrait cut-out.")
+parser.add_argument("src", help="portrait with a transparent background (PNG)")
+parser.add_argument("out", help="output folder")
+parser.add_argument("--theme", choices=["grey", "blue"], default="grey")
+args = parser.parse_args()
+SRC, OUT = args.src, args.out
 os.makedirs(OUT, exist_ok=True)
+
+# Colours per theme: the brightness ramp, the projector light and the background card.
+THEMES = {
+    "grey": {
+        "stops": [
+            (0.00, (14, 14, 16)),
+            (0.22, (52, 52, 56)),
+            (0.48, (116, 116, 122)),
+            (0.72, (176, 176, 182)),
+            (0.90, (222, 222, 226)),
+            (1.00, (248, 248, 250)),
+        ],
+        "light": (150, 150, 156), "ring": (70, 70, 70),
+        "card": (14, 14, 16), "card_glow": (40, 40, 44), "card_grid": (12, 12, 14),
+    },
+    "blue": {
+        "stops": [
+            (0.00, (4, 16, 52)),
+            (0.22, (12, 52, 150)),
+            (0.48, (32, 112, 255)),
+            (0.72, (84, 196, 255)),
+            (0.90, (170, 236, 255)),
+            (1.00, (236, 252, 255)),
+        ],
+        "light": (70, 180, 255), "ring": (150, 70, 0),
+        "card": (3, 8, 22), "card_glow": (12, 40, 110), "card_grid": (10, 26, 60),
+    },
+}
+THEME = THEMES[args.theme]
 rng = np.random.default_rng(7)
 
 # ---------------------------------------------------------------- load + crop
@@ -97,14 +130,7 @@ fade[-fade_rows:] = np.linspace(1, 0, fade_rows) ** 1.4
 ga *= fade[:, None]
 
 # ---------------------------------------------------------------- palette
-STOPS = [
-    (0.00, (4, 16, 52)),
-    (0.22, (12, 52, 150)),
-    (0.48, (32, 112, 255)),
-    (0.72, (84, 196, 255)),
-    (0.90, (170, 236, 255)),
-    (1.00, (236, 252, 255)),
-]
+STOPS = THEME["stops"]
 def palette(x):
     x = np.clip(x, 0, 1)
     out = np.zeros(x.shape + (3,), np.float32)
@@ -177,8 +203,8 @@ def projector(size, strength=1.0):
     disc = np.clip(1 - r, 0, 1) * 0.35
     a = np.clip(cone_a + (ring + disc) * strength, 0, 1)
     col = np.zeros((h, w, 3), np.float32)
-    col[...] = (70, 180, 255)
-    col += (ring[..., None] * np.array([150, 70, 0]))
+    col[...] = THEME["light"]
+    col += (ring[..., None] * np.array(THEME["ring"]))
     img = np.dstack([col.clip(0, 255), a * 255]).astype(np.uint8)
     im = Image.fromarray(img, "RGBA")
     g = im.filter(ImageFilter.GaussianBlur(6))
@@ -187,16 +213,16 @@ def projector(size, strength=1.0):
     return out
 
 def background(size):
-    """Dark card with a faint blueprint grid and a radial glow."""
+    """Dark card with a faint grid and a radial glow."""
     w, h = size
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
     r = np.hypot((xx - w / 2) / w, (yy - h * 0.45) / h)
-    base = np.array([3, 8, 22], np.float32)
-    glow = np.array([12, 40, 110], np.float32)
+    base = np.array(THEME["card"], np.float32)
+    glow = np.array(THEME["card_glow"], np.float32)
     t = np.clip(1 - r * 1.7, 0, 1)[..., None] ** 1.8
     col = base * (1 - t) + glow * t
     grid = ((xx % 32) < 1) | ((yy % 32) < 1)
-    col[grid] += np.array([10, 26, 60])[None, :] * (0.35 + 0.65 * t[..., 0][grid])[:, None]
+    col[grid] += np.array(THEME["card_grid"])[None, :] * (0.35 + 0.65 * t[..., 0][grid])[:, None]
     img = np.dstack([col.clip(0, 255), np.full((h, w), 255)]).astype(np.uint8)
     return Image.fromarray(img, "RGBA")
 
