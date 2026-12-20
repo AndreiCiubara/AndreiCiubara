@@ -9,11 +9,11 @@
   <a href="https://andreiciubara.me">andreiciubara.me</a>&ensp;·&ensp;<a href="https://www.linkedin.com/in/andreivasileciubara">LinkedIn</a>&ensp;·&ensp;Milan, Italy
 </p>
 
----
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-about-dark.svg"><img src="assets/title-about-light.svg" width="100%" alt="About"></picture>
 
 <img align="right" width="190" src="assets/hologram-grey.gif" alt="Pixelated grey hologram portrait of Andrei">
-
-### 1&ensp;About
 
 I have a strong interest in Mathematics and problem solving, and I dedicate much of my free time to Research and independent projects.
 
@@ -23,26 +23,18 @@ Outside of my academic work, I'm passionate about Chess and Artificial Intellige
 
 <br clear="right">
 
-### 2&ensp;Technical skills
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-skills-dark.svg"><img src="assets/title-skills-light.svg" width="100%" alt="Skills"></picture>
 
-**Languages.** Python, C, TypeScript, JavaScript, SQL, PHP, HTML/CSS.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Languages: Python, C, TypeScript, JavaScript, SQL, PHP, HTML/CSS. Computer science: algorithm design and complexity analysis, data structures. Quantitative methods: NumPy, pandas, portfolio optimisation, linear and integer programming, Excel modelling. AI and software: LLM agents, Next.js, React, Flask, SQLite, Docker, Git, Vitest."></picture>
 
-**Computer science.** Algorithm design and complexity analysis, data structures.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-projects-dark.svg"><img src="assets/title-projects-light.svg" width="100%" alt="Projects"></picture>
 
-**Quantitative methods.** NumPy, pandas, portfolio optimisation, linear and integer programming, Excel modelling.
-
-**AI and software.** LLM agents, Next.js, React, Flask, SQLite, Docker, Git, Vitest.
-
-### 3&ensp;Selected projects
-
-**[portfolio-lab](https://github.com/AndreiCiubara/portfolio-lab).** Markowitz, Ledoit–Wolf shrinkage, Black–Litterman and risk parity, implemented from first principles and evaluated out of sample on 58 years of US industry returns, net of trading costs and with significance tests. *Python, NumPy, cvxpy.*
-
-**[MACH · p4radigm](https://github.com/AndreiCiubara/MACH-P4radigm).** Five autonomous AI agents running a simulated health authority, built in 19 hours at the Milano Agentic City Hackathon under live rule changes, outages, prompt injections and impostor agents. Repository owner, release lead and author of the hospital agent. *Python, LLM agents, Docker.*
-
-**Network Brain** (private repository). Local-first relationship intelligence built on graph algorithms: decay scoring, Brandes betweenness, Tarjan cut vertices and modularity clustering. *TypeScript, Next.js, SQLite.*
-
-**[FocusAid](https://github.com/AurelianVIII/Katchy).** "Catch me up" summaries of missed lecture moments, using an in-browser LLM and webcam attention tracking. Built at the BAINSA Hackathon; I led the summaries workstream and the integration. *TypeScript, WebLLM, MediaPipe.*
-
-**[Astraia](https://github.com/AndreiCiubara/astraia-demo).** Guided CSRD sustainability-reporting assistant: five data-collection steps produce an ESRS-structured report. *Python, Flask, SQLite.*
-
-<p align="right">∎</p>
+<p>
+<a href="https://github.com/AndreiCiubara/portfolio-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-lab-dark.svg"><img src="assets/card-portfolio-lab-light.svg" width="100%" alt="portfolio-lab: Markowitz, Ledoit–Wolf shrinkage, Black–Litterman and risk parity, evaluated out of sample on 58 years of US industry returns."></picture></a>
+</p>
+<p>
+<a href="https://github.com/AndreiCiubara/MACH-P4radigm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mach-dark.svg"><img src="assets/card-mach-light.svg" width="50%" alt="MACH · p4radigm: five autonomous AI agents running a simulated health authority, built in 19 hours."></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-network-brain-dark.svg"><img src="assets/card-network-brain-light.svg" width="50%" alt="Network Brain (private): relationship intelligence built on graph algorithms."></picture>
+</p>
+<p>
+<a href="https://github.com/AurelianVIII/Katchy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-focusaid-dark.svg"><img src="assets/card-focusaid-light.svg" width="50%" alt="FocusAid: lecture catch-up summaries with an in-browser LLM and attention tracking."></picture></a><a href="https://github.com/AndreiCiubara/astraia-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-astraia-dark.svg"><img src="assets/card-astraia-light.svg" width="50%" alt="Astraia: guided CSRD sustainability-reporting assistant."></picture></a>
+</p>
