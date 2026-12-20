@@ -58,7 +58,14 @@ PROJECTS = [
         "implemented from first principles and evaluated out of sample on 58 years of US "
         "industry returns, net of trading costs and with significance tests.",
         "stack": "Python · NumPy · cvxpy",
-        "wide": True,
+    },
+    {
+        "slug": "vol-lab",
+        "title": "vol-lab",
+        "text": "GARCH, GJR-GARCH and HAR volatility models written from scratch and checked "
+        "against the arch package, then compared out of sample on 15 years of the S&P 500 "
+        "with QLIKE, Diebold–Mariano, the model confidence set and VaR backtests.",
+        "stack": "Python · NumPy · SciPy",
     },
     {
         "slug": "mach",
@@ -72,17 +79,18 @@ PROJECTS = [
     {
         "slug": "network-brain",
         "title": "Network Brain",
-        "text": "Local-first relationship intelligence built on graph algorithms: decay "
-        "scoring, Brandes betweenness, Tarjan cut vertices and modularity clustering.",
+        "text": "Local-first relationship intelligence on a typed-array graph engine: Brandes "
+        "betweenness, Louvain communities and Hopcroft–Tarjan bridges, with community "
+        "detection 258 times faster than the first version.",
         "stack": "TypeScript · Next.js · SQLite",
-        "private": True,
     },
     {
         "slug": "astraia",
         "title": "Astraia",
-        "text": "Guided CSRD sustainability-reporting assistant: five data-collection steps "
-        "produce an ESRS-structured report.",
-        "stack": "Python · Flask · SQLite",
+        "text": "Guided CSRD sustainability-reporting assistant: a five-step wizard maps each "
+        "answer to the ESRS disclosure requirements and produces the report, its ESRS "
+        "content index and a JSON export.",
+        "stack": "Python · Flask · SQLAlchemy",
         "wide": True,
     },
 ]
