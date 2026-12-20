@@ -59,6 +59,7 @@ things where mathematics meets real decisions: quantitative tools, multi-agent A
 
 | Project | What it is | Stack |
 |---|---|---|
+| **[portfolio-lab](https://github.com/AndreiCiubara/portfolio-lab)** | Markowitz, Ledoit-Wolf shrinkage, Black-Litterman and risk parity built from the equations up, then tested walk-forward on 58 years of US industry returns, net of trading costs and with significance tests. 52 tests, CI. | Python · NumPy · cvxpy |
 | **[MACH · p4radigm](https://github.com/AndreiCiubara/MACH-P4radigm)** | Five autonomous AI agents running a simulated health authority, built in 19h under live rule changes, outages, prompt injections and impostor agents. I owned the repo, the release log and the hospital agent. | Python · LLM agents · Docker |
 | **Network Brain** | Local-first relationship intelligence: decay scoring, Brandes betweenness, Tarjan cut vertices, modularity clustering and intro suggestions. 17 test suites. | TypeScript · Next.js 15 · SQLite |
 | **[FocusAid](https://github.com/AurelianVIII/Katchy)** | BAINSA Hackathon: AI "catch me up" summaries for missed lecture moments, with an in-browser LLM and webcam attention tracking. I owned the summaries workstream and integration. | TypeScript · WebLLM · MediaPipe |
@@ -68,7 +69,6 @@ things where mathematics meets real decisions: quantitative tools, multi-agent A
 
 ### 🔭 Currently building
 
-- A standalone **portfolio optimisation & backtesting** library: Markowitz, Black-Litterman, risk parity, walk-forward tests
 - Short **quant notebooks**: volatility forecasting, pairs trading, option pricing
 
 ---
