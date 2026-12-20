@@ -78,19 +78,12 @@ PROJECTS = [
         "private": True,
     },
     {
-        "slug": "focusaid",
-        "title": "FocusAid",
-        "text": "“Catch me up” summaries of missed lecture moments, using an in-browser "
-        "LLM and webcam attention tracking. Built at the BAINSA Hackathon; I led the "
-        "summaries workstream and the integration.",
-        "stack": "TypeScript · WebLLM · MediaPipe",
-    },
-    {
         "slug": "astraia",
         "title": "Astraia",
         "text": "Guided CSRD sustainability-reporting assistant: five data-collection steps "
         "produce an ESRS-structured report.",
         "stack": "Python · Flask · SQLite",
+        "wide": True,
     },
 ]
 
