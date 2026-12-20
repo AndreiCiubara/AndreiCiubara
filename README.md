@@ -11,7 +11,7 @@
 
 ---
 
-<img align="right" width="190" src="assets/hologram.gif" alt="Pixelated grey hologram portrait of Andrei">
+<img align="right" width="190" src="assets/hologram-grey.gif" alt="Pixelated grey hologram portrait of Andrei">
 
 ### 1&ensp;About
 
