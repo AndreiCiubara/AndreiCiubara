@@ -52,6 +52,14 @@ SKILLS = [
 
 PROJECTS = [
     {
+        "slug": "porism",
+        "title": "porism",
+        "text": "A theorem prover for olympiad geometry that grew out of a BAINSA talk on "
+        "AlphaGeometry. It solves all 30 problems of AlphaGeometry's benchmark in two seconds "
+        "on one CPU core, with no neural network, and a second program checks every proof.",
+        "stack": "C · Python · PyTorch",
+    },
+    {
         "slug": "portfolio-lab",
         "title": "portfolio-lab",
         "text": "Markowitz, Ledoit–Wolf shrinkage, Black–Litterman and risk parity, "
@@ -91,7 +99,6 @@ PROJECTS = [
         "answer to the ESRS disclosure requirements and produces the report, its ESRS "
         "content index and a JSON export.",
         "stack": "Python · Flask · SQLAlchemy",
-        "wide": True,
     },
 ]
 
