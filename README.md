@@ -13,7 +13,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-about-dark.svg"><img src="assets/title-about-light.svg" width="100%" alt="About"></picture>
 
-<img align="right" width="190" src="assets/hologram-grey.gif" alt="Pixelated grey hologram portrait of Andrei">
+<a href="https://raw.githubusercontent.com/AndreiCiubara/AndreiCiubara/main/assets/portrait-dark.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.svg"><img align="right" width="394" src="assets/portrait-light.svg" alt="Portrait of Andrei Vasile Ciubara drawn with mathematical symbols: integral signs for the hair, theorems on the jacket"></picture></a>
 
 I have a strong interest in Mathematics and problem solving, and I dedicate much of my free time to Research and independent projects.
 
