@@ -43,6 +43,8 @@ PROJECTS = {
     "network-brain": ("Network Brain", [("typescript", "TypeScript"), ("nextjs", "Next.js"), ("sqlite", "SQLite")]),
     "astraia": ("Astraia", [("python", "Python"), ("flask", "Flask"), ("sqlite", "SQLite")]),
 }
+# Logos with a colour of their own, as on the website; those that are black or white take the ink
+LOGOS = {"bocconi": ("#044689", ' style="--letter:#fff"'), "spods": ("#0066ff",)}
 # Two arrangements in one image: which of them shows depends on the width it is given
 FOLD = ".narrow{display:none}@media (max-width:%dpx){.wide{display:none}.narrow{display:inline}}"
 
@@ -64,7 +66,7 @@ class Press:
         for part in parts:
             if isinstance(part, tuple):
                 height = 0.86 * size
-                out += self.icons.draw(part[0], x, y - 0.76 * size, height, self.t["ink"])
+                out += self.icons.draw(part[0], x, y - 0.76 * size, height, *LOGOS.get(part[0], (self.t["ink"],)))
                 x += self.icons.width(part[0], height) + gap
             else:
                 out += self.sans.text(part, x, y, size, self.t["ink2"])
