@@ -36,6 +36,7 @@ matplotlib.rcParams["mathtext.fontset"] = "cm"
 
 WIDTH, HEIGHT = 394, 311  # size on the page; every length below is in these pixels
 FOOT = 8  # empty strip below the picture: on a phone the text follows right under it
+TRIM = 7, 14  # empty margins that are cut off at the left and at the right
 Q = 6  # canvas pixels per page pixel while drawing
 SHAPE = (HEIGHT * Q, WIDTH * Q)
 CROP = (-1.402, -0.674, 2.971)  # left, top and width of the picture, in widths of the face
@@ -689,7 +690,7 @@ def write_svg(sheets, opacity, theme, path, levels=24):
             body.append("</g>")
     path.write_text(
         '<svg xmlns="http://www.w3.org/2000/svg" '
-        f'viewBox="0 0 {WIDTH * 10} {(HEIGHT + FOOT) * 10}" role="img" aria-label="{TITLE}">'
+        f'viewBox="{TRIM[0] * 10} 0 {(WIDTH - sum(TRIM)) * 10} {(HEIGHT + FOOT) * 10}" role="img" aria-label="{TITLE}">'
         f"<title>{TITLE}</title>"
         f"<style>@media(min-height:500px){{svg{{background:{PAPER[theme]}}}}}</style>"
         f"<defs>{''.join(outlines)}</defs>"
