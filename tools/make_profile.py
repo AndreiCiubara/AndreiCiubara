@@ -56,8 +56,9 @@ class Press:
         self.t, self.sans, self.demi, self.icons = theme, sans, demi, icons
 
     def name(self) -> str:
-        ink, size, lines = self.t["ink"], 130, ("Andrei", "Vasile", "Ciubara")
-        body = "".join(self.demi.text(word, -3, 95 + 0.86 * size * k, size, ink, tracking=-0.022) for k, word in enumerate(lines))
+        """Three lines; the last one stands where the portrait beside it ends."""
+        ink, size, lines = self.t["ink"], 65, ("Andrei", "Vasile", "Ciubara")
+        body = "".join(self.demi.text(word, -1.5, 318 - 0.86 * size * (2 - k), size, ink, tracking=-0.022) for k, word in enumerate(lines))
         return image("Andrei Vasile Ciubara", body, box=(461, 326))
 
     def phrase(self, parts: list, x: float, y: float, size: float) -> tuple[str, float]:
