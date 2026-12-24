@@ -1,6 +1,6 @@
 <p><a href="https://andreiciubara.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/name.svg"><img src="assets/light/name.svg" width="54.5%" alt="Andrei Vasile Ciubara"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.svg"><img src="assets/portrait-light.svg" width="45%" alt="Portrait of Andrei Vasile Ciubara drawn with mathematical symbols: integral signs for the hair, theorems on the jacket"></picture></a></p>
 
-<p><a href="https://andreiciubara.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/roles.svg"><img src="assets/light/roles.svg" width="100%" height="62" alt="BSc in Econ &amp; CS @ Bocconi. BAINSA, TEF Ignition and incoming Data &amp; AI intern @ Spods"></picture></a><br>
+<p><a href="https://andreiciubara.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/roles.svg"><img src="assets/light/roles.svg" width="100%" height="62" alt="BSc in Econ &amp; CS @ Bocconi. BAINSA, TEF Ignition ’26 and incoming Data &amp; AI intern @ Spods"></picture></a><br>
 <a href="https://andreiciubara.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/website.svg"><img src="assets/light/website.svg" height="34" alt="andreiciubara.me"></picture></a><a href="https://www.linkedin.com/in/andreivasileciubara"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/linkedin.svg"><img src="assets/light/linkedin.svg" height="34" alt="LinkedIn"></picture></a><a href="https://andreiciubara.me/#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/milan.svg"><img src="assets/light/milan.svg" height="34" alt="Milan, Italy"></picture></a></p>
 
 <h3><a href="https://andreiciubara.me/#about"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/title-about.svg"><img src="assets/light/title-about.svg" width="100%" height="88" alt="About"></picture></a></h3>
@@ -39,7 +39,7 @@ GARCH, GJR-GARCH and HAR volatility models written from scratch and checked agai
 
 <h4><a href="https://github.com/AndreiCiubara/MACH-P4radigm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/line-mach.svg"><img src="assets/light/line-mach.svg" width="100%" height="58" alt="MACH, p4radigm (Python, LLM agents, Docker)"></picture></a></h4>
 
-Five autonomous AI agents running a simulated health authority, built in 19 hours at the Milano Agentic City Hackathon under live rule changes, outages, prompt injections and impostor agents. Repository owner, release lead and author of the hospital agent.
+Five autonomous AI agents running a simulated health authority, built in 19 hours at the Milano Agentic City Hackathon under live rule changes, outages, prompt injections and impostor agents. I own the repository and took the hospital agent from a teammate's first version through ten releases, directing the AI that wrote the code.
 
 <p><a href="https://github.com/AndreiCiubara/MACH-P4radigm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/mach.svg"><img src="assets/light/mach.svg" width="100%" height="204" alt="The five agents and a citizen exchanging messages, from the first symptom to a booked visit"></picture></a></p>
 

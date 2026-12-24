@@ -78,7 +78,7 @@ class Press:
         """The degree, and in turn with it the other three."""
         space = self.sans.width("n n", 100) / 100 - 2 * self.sans.width("n", 100) / 100
         degree = lambda y, z: self.phrase(["BSc in Econ & CS @ ", ("bocconi",), "Bocconi"], 0, y, z)[0]
-        first = [("bainsa",), "BAINSA, ", ("tef",), "TEF Ignition and"]
+        first = [("bainsa",), "BAINSA, ", ("tef",), "TEF Ignition ’26 and"]
         second = ["incoming Data & AI intern @ ", ("spods",), "Spods"]
 
         def line(y, z):
@@ -103,7 +103,7 @@ class Press:
                 .a,.b{animation:none;opacity:1}.a{transform:translateY(-14px)}.b{transform:translateY(14px)}
                 @media (max-width:539px){.a{transform:translateY(-9px) scale(.92)}.b{transform:translateY(11px) scale(.92)}}
             }"""
-        return image("BSc in Econ & CS @ Bocconi. BAINSA, TEF Ignition and incoming Data & AI intern @ Spods.", body, height=62, style=style)
+        return image("BSc in Econ & CS @ Bocconi. BAINSA, TEF Ignition ’26 and incoming Data & AI intern @ Spods.", body, height=62, style=style)
 
     def link(self, icon: str, label: str, underlined: bool) -> str:
         size, y, height = 17.5, 22, 17
